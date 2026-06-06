@@ -1,0 +1,36 @@
+# 🚀 Trabajo Integrador Final - Programación II
+Desarrollo de una API REST con integración de modelos de Machine Learning utilizando FastAPI y desplegado en Fly.io.
+
+---
+
+## 👥 Integrantes
+* **Nombre Completo** - DNI: XXXXXXXX - email@ejemplo.com
+* **Nombre Completo** - DNI: XXXXXXXX - email@ejemplo.com
+* **Nombre Completo** - DNI: XXXXXXXX - email@ejemplo.com
+
+---
+
+## 🌐 URLs del Proyecto
+* **URL Pública de la API:** [https://tp-final.fly.dev](https://tp-final.fly.dev)
+* **Documentación Automática (Swagger):** [https://tp-final.fly.dev/docs](https://tp-final.fly.dev/docs)
+
+---
+
+## 🛠️ Estructura y Endpoints de la API
+La API cuenta con los siguientes endpoints únicos y obligatorios:
+
+1. **`GET /status`**: Verifica el correcto funcionamiento y estado de la API.
+2. **`GET /info`**: Devuelve un JSON estructurado con la información de la materia, los integrantes, descripción de los modelos utilizados e instrucciones de uso.
+3. **`POST /modelo1`**: Endpoint de **Clasificación** que utiliza el dataset **Iris** para predecir la especie de flor.
+4. **`POST /modelo2`**: Endpoint de **Regresión** que utiliza el dataset **California Housing** para estimar el valor de una vivienda.
+5. **`GET /docs`**: Interfaz interactiva de Swagger para probar los endpoints en tiempo real.
+
+---
+
+## 💻 Desarrollo Local (Testing)
+Contamos con un entorno virtual configurado en la raíz del entorno de desarrollo. Para correr la API de forma local y realizar pruebas rápidas antes del deploy:
+
+1. Asegurarse de tener las dependencias instaladas (`pip install -r requirements.txt`).
+2. Ejecutar el comando del Makefile:
+   ```bash
+   make run-local
