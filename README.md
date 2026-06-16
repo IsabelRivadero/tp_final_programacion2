@@ -19,11 +19,11 @@
 ## Estructura y Endpoints de la API
 [cite_start]La API cuenta con los siguientes endpoints únicos y obligatorios[cite: 42, 43]:
 
-1. [cite_start]**`GET /status`**: Verifica el funcionamiento de la API[cite: 43].
-2. [cite_start]**`GET /info`**: Devuelve la información general del proyecto, integrantes y modelos en formato JSON[cite: 43, 114].
-3. [cite_start]**`POST /modelo1`**: Predicciones de clasificación utilizando el modelo entrenado con el dataset Iris[cite: 33, 43].
-4. [cite_start]**`POST /modelo2`**: Predicciones de regresión utilizando el modelo entrenado con California Housing[cite: 38, 43].
-5. [cite_start]**`GET /docs`**: Documentación automática e interactiva generada por FastAPI[cite: 43].
+1. **`GET /status`**: Verifica el funcionamiento de la API.
+2. **`GET /info`**: Devuelve la información general del proyecto, integrantes y modelos en formato JSON.
+3. **`POST /modelo1`**: Predicciones de clasificación utilizando el modelo entrenado con el dataset Iris.
+4. **`POST /modelo2`**: Predicciones de regresión utilizando el modelo entrenado con California Housing.
+5. **`GET /docs`**: Documentación automática e interactiva generada por FastAPI.
 
 ---
 
