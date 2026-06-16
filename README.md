@@ -1,22 +1,22 @@
-# 🚀 Trabajo Integrador Final - Programación II
+# Trabajo Integrador Final - Programación II
 [cite_start]Desarrollo de una API REST con integración de modelos de Machine Learning utilizando FastAPI y desplegado en Fly.io[cite: 1, 2].
 
 ---
 
-## 👥 Integrantes
-* [cite_start]**Adalisa [Apellido]** - DNI: XXXXXXXX - email@ejemplo.com [cite: 14]
-* [cite_start]**[Nombre Compañero]** - DNI: XXXXXXXX - email@ejemplo.com [cite: 14]
-* [cite_start]**[Nombre Compañero]** - DNI: XXXXXXXX - email@ejemplo.com [cite: 14]
+## Integrantes
+* [cite_start]**Isabel Rivadero** - isa.work.rivadero@gmail.com
+* [cite_start]**Eva Ortega** - maeva.oc@gmail.com
+* [cite_start]**Agustin Lehrer** - Lerer918@gmail.com
 
 ---
 
-## 🌐 URLs del Proyecto
+## URLs del Proyecto
 * [cite_start]**URL Pública de la API:** [https://tp-final.fly.dev](https://tp-final.fly.dev) [cite: 19]
 * [cite_start]**Documentación Automática (Swagger):** [https://tp-final.fly.dev/docs](https://tp-final.fly.dev/docs) [cite: 20]
 
 ---
 
-## 🛠️ Estructura y Endpoints de la API
+## Estructura y Endpoints de la API
 [cite_start]La API cuenta con los siguientes endpoints únicos y obligatorios[cite: 42, 43]:
 
 1. [cite_start]**`GET /status`**: Verifica el funcionamiento de la API[cite: 43].
@@ -27,9 +27,9 @@
 
 ---
 
-## 💻 Desarrollo Local (Testing)
-[cite_start]Para correr la API localmente en tu computadora para hacer pruebas rápidas[cite: 46]:
+## Desarrollo Local (Testing)
+Para correr la API localmente:
 
-1. Asegurarse de tener las dependencias instaladas:
+1. Asegurarse de tener las dependencias instaladas dentro de tu entorno virtual:
    ```bash
-   pip install -r requirements.txt# tp_final_programacion2
+   pip install -r requirements.txt

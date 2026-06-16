@@ -1,5 +1,5 @@
 """
-TP Final – Programación II
+TP Final Programación II
 API REST con integración de modelos de Machine Learning.
 
 Endpoints:
@@ -67,7 +67,7 @@ async def lifespan(app: FastAPI):
     """Carga los modelos de ML al iniciar la aplicación."""
     modelos["iris"] = joblib.load("modelos_entrenados/modelo_iris.pkl")
     modelos["housing"] = joblib.load("modelos_entrenados/modelo_housing.pkl")
-    print("✅ Modelos cargados exitosamente")
+    print("Modelos cargados exitosamente")
     yield
     modelos.clear()
 
@@ -107,18 +107,21 @@ async def get_info():
         ),
         "integrantes": [
             {
-                "nombre": "Eva ",
-                "email": "integrante1@ejemplo.com",
+                "nombre": "Eva Ortega",
+                "dni": "12345671",
+                "email": "maeva.oc@gmail.com",
             },
             {
-                "nombre": "Agustin Lehrer",
-                "email": "integrante1@ejemplo.com",
+                "nombre": "Agustin Lerer",
+                "dni": "12345672",
+                "email": "Lerer918@gmail.com",
             },
             {
                 "nombre": "Isabel Rivadero",
+                "dni": "12345673",
                 "email": "isa.work.rivadero@gmail.com",
             }
-            # TODO: Agregar datos reales de los integrantes del equipo
+            
         ],
         "modelo_clasificacion": {
             "nombre": "Iris Flower Classifier",
@@ -176,7 +179,7 @@ async def predict_clasificacion(data: IrisInput):
     - Las probabilidades para cada clase
     """
     try:
-        # Crear DataFrame con los nombres de features originales del modelo
+        # Creacion de DataFrame con los nombres de features originales del modelo
         # para evitar warnings de sklearn
         df_input = pd.DataFrame(
             [[data.sepal_length, data.sepal_width, data.petal_length, data.petal_width]],
@@ -208,7 +211,7 @@ async def predict_regresion(data: HousingInput):
     de California y devuelve el valor estimado de la vivienda.
     """
     try:
-        # Crear DataFrame con los nombres de features originales del modelo
+        # Creacion de DataFrame con los nombres de features originales del modelo
         df_input = pd.DataFrame(
             [[data.MedInc, data.HouseAge, data.AveRooms, data.AveBedrms,
               data.Population, data.AveOccup, data.Latitude, data.Longitude]],
